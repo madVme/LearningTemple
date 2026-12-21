@@ -1,0 +1,37 @@
+[
+  {
+    "nom": "Mathématiques",
+    "dossier": "mathematiques",
+    "chapitres": []
+  },
+  {
+    "nom": "Physique",
+    "dossier": "physique",
+    "chapitres": []
+  },
+  {
+    "nom": "Chimie",
+    "dossier": "chimie",
+    "chapitres": []
+  },
+  {
+    "nom": "Sciences industrielles",
+    "dossier": "sciences-industrielles",
+    "chapitres": []
+  },
+  {
+    "nom": "Informatique",
+    "dossier": "informatique",
+    "chapitres": []
+  },
+  {
+    "nom": "Français-philosophie",
+    "dossier": "francais-philosophie",
+    "chapitres": []
+  },
+  {
+    "nom": "Anglais",
+    "dossier": "anglais",
+    "chapitres": []
+  }
+]
